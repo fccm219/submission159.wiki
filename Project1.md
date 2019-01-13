@@ -14,7 +14,7 @@ You should start this assignment by understanding the 11 tap FIR filter, and imp
 
 ## 2.   Preparation
 
-Before you start, we strongly suggest that you go through these high-level synthesis tutorials: Lab 1, Lab 2 and Lab 3 in this document: *ug871-vivado-high-level-synthesis-tutorial.pdf*. You can find this document and lab files at [here](https://github.com/fccm219/submission159/master/labs/Vivado_HLS_Tutorial.zip?raw=true).
+Before you start, we strongly suggest that you go through these high-level synthesis tutorials: Lab 1, Lab 2 and Lab 3 in this document: *ug871-vivado-high-level-synthesis-tutorial.pdf*. You can find this document and lab files at [here](https://github.com/fccm219/submission159/blob/master/labs/Vivado_HLS_Tutorial.zip?raw=true).
 
 ## 3.   Materials
 
