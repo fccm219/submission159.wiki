@@ -23,7 +23,7 @@ FPGA book: [download](https://github.com/fccm219/submission159/raw/master/book_f
      * [AXI Lite](https://github.com/fccm219/submission159/wiki/PYNQExample)
 
 * ## Lab 3
-     * [AXI stream]()
+     * [AXI stream](AXI_stream)
      * [AXI stream multi IO]()
 
 * ## Lab 4
