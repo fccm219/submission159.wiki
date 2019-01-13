@@ -20,7 +20,7 @@ Before you start, we strongly suggest that you go through these high-level synth
 
 You can download the project files here:
 
-* [project1.zip](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/project1.zip?raw=true)
+* [project1.zip](https://github.com/fccm219/submission159/blob/master/labs/project1.zip?raw=true)
 
 * fir11 folder: 11 tap fir filter
     * fir.cpp - Implements top level function
@@ -60,7 +60,7 @@ The first step for the project is to get a functionally correct design working f
 You must complete the following  tasks:
 
 1. First, implement a functionally correct, but not optimized, 128 tap FIR filter. This is your *baseline* implementation.  **Use the provided script.tcl to create your project.**
-2. Then generate one or multiple designs that will help you answer the questions in [your report](project1-template). In your answers, you should reference the design that you generated for your experiment. You can reference the same design from multiple answers. Your resulting code must always be functionally correct, i.e., match the golden output. In your report you need to clearly answer the effect of following optimizations on your design. You can test other optimizations as you wish, but you do not need to include in the report.
+2. Then generate one or multiple designs that will help you answer the questions in your report. In your answers, you should reference the design that you generated for your experiment. You can reference the same design from multiple answers. Your resulting code must always be functionally correct, i.e., match the golden output. In your report you need to clearly answer the effect of following optimizations on your design. You can test other optimizations as you wish, but you do not need to include in the report.
 
 3. Finally, generate your best architecture by combining any number of optimizations that you wish.
 
@@ -108,7 +108,7 @@ The specific things you must do in this section are:
 
 * Write a host program “host_fir.ipynb”. The expected output is as shown below:
 
-![Final Plot](https://github.com/KastnerRG/pp4fpgas/blob/master/labs/images/demo1.png)
+![Final Plot](https://github.com/fccm219/submission159/blob/master/labs/images/demo1.png)
 
 ## 8. Report Guidelines
 
@@ -167,8 +167,6 @@ Figure 1 shows an example graph of resource usage for 8 designs. Figure 2 shows 
 
 ## 9.   Submission Procedure
 
-You should submit a report as described in the [report instructions for project 1](project1-template).
-
 You must also submit your code (and only your code, not other files). Your code should have everything in it so that we can synthesize it directly. This means that you should use pragmas in your code, and not use the GUI to insert optimization directives. We must be able to only import your fir.cpp/h file and directly synthesize it. You can assume that we have correctly set up the design environment (fir_test.cpp, etc.).
 
 You must follow the file structure below. We use automated scripts to pull your data, so **DOUBLE CHECK** your file/folder names to make sure it corresponds to the instructions.
@@ -185,7 +183,7 @@ This folder must be organized as follows:
 * Folder **fir128_optimized4**: fir.h | fir.cpp | script.tcl | fir_csynth.rpt | fir_csynth.xml
 * Folder **fir128_optimized5**: fir.h | fir.cpp | script.tcl | fir_csynth.rpt | fir_csynth.xml
 * Folder **fir128_best**: fir.h | fir.cpp | script.tcl | fir_csynth.rpt | fir_csynth.xml
-* Folder **demo**: (*WES students only*) host_fir.ipynb | bitstream | tcl file | results.[jpg|png]
+* Folder **demo**: host_fir.ipynb | bitstream | tcl file | results.[jpg|png]
 
 * *fir128_optimizedN* correspond to the architectures that you generated to answer the questions. You can have one or multiple, just make sure the code is readable (i.e., do not put multiple optimizations commented out in the same file).
 * *fir128_best* is the folder containing your best architecture.
