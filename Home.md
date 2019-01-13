@@ -24,7 +24,7 @@ FPGA book: [download](https://github.com/fccm219/submission159/raw/master/book_f
 
 * ## Lab 3
      * [AXI stream](AXI_stream)
-     * [AXI stream multi IO]()
+     * [AXI stream multi IO](AXI_stream_multi)
 
 * ## Lab 4
      * [PL-PS Interrupt]()
