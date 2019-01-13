@@ -17,10 +17,10 @@ FPGA book: [download](https://github.com/fccm219/submission159/raw/master/book_f
 
 # Labs
 * ## Lab 1
-     * [Vivado HLS]()
+     * [Vivado HLS](https://github.com/fccm219/submission159/blob/master/labs/Lab1.zip?raw=true)
 
 * ## Lab 2
-     * [AXI Lite]()
+     * [AXI Lite](https://github.com/fccm219/submission159/wiki/PYNQ-example)
 
 * ## Lab 3
      * [AXI stream]()
