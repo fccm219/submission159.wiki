@@ -8,7 +8,7 @@ In this section you learn how to create a project in Vivado_HLS, synthesis your 
 
 ### 1.1) Download code and create a Vivado_HLS project
 
-Download and unzip [streamMul.zip](https://bitbucket.org/akhodamoradi/pynq_interface/downloads/streamMul.zip). Generate your project using the provided *script.tcl* file:
+Download and unzip [streamMul.zip](https://github.com/fccm219/submission159/blob/master/labs/streamMul.zip). Generate your project using the provided *script.tcl* file:
 
 Linux: open a terminal, make sure your environment is set, navigate to *streamMul* folder, and run the following:
 ```
